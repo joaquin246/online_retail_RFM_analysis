@@ -1,6 +1,6 @@
 # Segmentación de Clientes con RFM y K-Means
 
-Análisis de clustering sobre el dataset "Online Retail" (UCI) para identificar segmentos de clientes accionables. Este proyecto forma parte de mi portafolio de Data Science.
+Análisis de clustering sobre el dataset "Online Retail" (UCI) para identificar segmentos de clientes accionables.
 
 ---
 
